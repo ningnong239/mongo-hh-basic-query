@@ -1,16 +1,27 @@
 {
   "name": "mongodb-hh-basic-query",
   "version": "1.0.0",
-  "description": "",
+  "description": "- Clone repo นี้ลงไปบนเครื่อง\r - ตรวจสอบว่า MongoDB เปิดอยู่\r - ให้ `cd` เข้ามาที่ Repo นี้ แล้วพิมพ์ Command `node app.js` ลงไปใน CLI",
   "main": "exercise-1.js",
   "type": "module",
   "scripts": {
+    "script": "start"
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "mongodb": "^4.10.0"
-  }
+    "express": "^5.1.0",
+    "mongodb": "^4.10.0",
+    "nodemon": "^3.1.10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ningnong239/mongo-hh-basic-query.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ningnong239/mongo-hh-basic-query/issues"
+  },
+  "homepage": "https://github.com/ningnong239/mongo-hh-basic-query#readme"
 }
